@@ -4,7 +4,7 @@ It has a set of examples and explanations about precintcon's functions. Check ou
 
 + Getting Started by Example
 + [Concentration Index (CI)](https://github.com/lucasvenez/precintcon/wiki/Concentration-Index-(CI))
-+ Percent of Normal (PN)
++ [Percent of Normal (PN)](https://github.com/lucasvenez/precintcon/wiki/Percent-of-Normal-(PN))
 + Precipitation Concentration Degree (PCD)
 + Precipitation Concentration Index (PCI)
 + Rainfall Anomaly Index (RAI)
