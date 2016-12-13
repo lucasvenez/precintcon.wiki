@@ -1,4 +1,4 @@
-The Concentration Index (CI) [[1]](http://www.google.com) is calculated as:
+The Concentration Index (CI) [\[1\]](http://www.google.com) is calculated as:
 
 ```
 library(precintcon)
