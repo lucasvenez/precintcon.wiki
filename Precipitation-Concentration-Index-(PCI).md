@@ -20,7 +20,7 @@ Function `pn` accepts a daily or monthly precipitation serie and emits the Perce
 ```
 library(precintcon)
 
-precipt <- read.data("/home/precintcon/data-serie.csv", sep = ";", dec = ".", header = T)
+precipt <- read.data("/home/precintcon/data.csv", sep = ";", dec = ".", header = T)
 
 pn(precipt, scale = "d")
 ```
