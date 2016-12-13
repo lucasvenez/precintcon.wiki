@@ -2,7 +2,7 @@ Welcome to the precintcon wiki!
 
 It has a set of examples and explanations about precintcon's functions. Check out the indexes implemented by precintcon:
 
-+ Concentration Index (CI)
++ [Concentration Index (CI)](https://github.com/lucasvenez/precintcon/wiki/Concentration-Index-(CI))
 + Percent of Normal (PN)
 + Precipitation Concentration Degree (PCD)
 + Precipitation Concentration Index (PCI)
