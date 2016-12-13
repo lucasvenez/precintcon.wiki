@@ -2,6 +2,8 @@
 
 [Concentration Index](https://github.com/lucasvenez/precintcon)
 
+[Percent of Normal](https://github.com/lucasvenez/precintcon)
+
 [Precipitation Concentration Degree](https://github.com/lucasvenez/precintcon)
 
 [Precipitation Concentration Index](https://github.com/lucasvenez/precintcon)
