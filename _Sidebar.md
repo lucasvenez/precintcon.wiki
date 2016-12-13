@@ -1,9 +1,9 @@
 **Indexes**
-- Concentration Index
-- Precipitation Concentration Degree
-- Precipitation Concentration Index
-- Standardized Precipitation Index
-- Rainfall Anomaly Index
+- CI
+- PCD
+- PCI
+- RAI
+- SPI
 
 **Others**
 - Reading Data
