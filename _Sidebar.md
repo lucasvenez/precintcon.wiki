@@ -1,11 +1,12 @@
 **Indexes**
 
-CI
-PCD
-PCI
-RAI
-SPI
+Concentration Index
+Precipitation Concentration Degree
+Precipitation Concentration Index
+Rainfall Anomaly Index
+Standardized Precipitation Index
 
 **Others**
-- Reading Data
-- Converting Data
+
+Reading Data
+Converting Data
