@@ -1,6 +1,6 @@
 ### Table of Contents
 - [Description](#description)
-- [Parameters}(#parameters)
+- [Parameters](#parameters)
 - [Calculation Example](#calculation-example)
 - [Plot Example](#plot-example)
 
