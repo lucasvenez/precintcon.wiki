@@ -1,4 +1,4 @@
-The Percent of Normal (PN) is calculated as:
+## Calculating
 
 ```
 library(precintcon)
@@ -6,4 +6,14 @@ library(precintcon)
 precipt <- read.data("/home/precintcon/data.csv", sep = ";", dec = ".", header = T)
 
 pn(precipt)
+```
+
+## Plotting
+
+```
+library(precintcon)
+
+precipt <- read.data("/home/precintcon/data.csv", sep = ";", dec = ".", header = T)
+
+pplot.pn(precipt)
 ```
