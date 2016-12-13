@@ -1,12 +1,9 @@
 **Indexes**
+
 CI
-
 PCD
-
 PCI
-
 RAI
-
 SPI
 
 **Others**
