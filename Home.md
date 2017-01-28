@@ -12,4 +12,4 @@ It has a set of examples and explanations about precintcon's functions. Check ou
 Frequently Asked Questions (FAQ)
 
 + What is the structure of files handled by precintcon?
-+ How to convert netCDF files to precintcon ones?
++ [How to convert netCDF files to precintcon ones?](https://github.com/lucasvenez/precintcon/wiki/How-to-convert-netCDF-to-precintcon-data%3F)
