@@ -51,7 +51,7 @@ df2precintcon <- function(df) {
 #
 # Loading file
 #
-nc <- nc_open("../../Downloads/sa24.daily.2.5.1940-2012.nc")
+nc <- nc_open("sa24.daily.2.5.1940-2012.nc")
 
 #
 # Creating date data.frame
@@ -104,7 +104,7 @@ for (lon in 1:length(nc$var$precip$dim[[1]]$vals))
       
       file.name <- paste(lat.name, "_", lon.name, "_", min(result$year), "_", max(result$year), ".csv", sep = "")
       
-      write.table(result, paste("/home/lucas/precintcon/", file.name, sep = ""), sep = ";", row.names = F, col.names = T, dec = ",", na = "")
+      write.table(result, paste("/home/precintcon/", file.name, sep = ""), sep = ";", row.names = F, col.names = T, dec = ",", na = "")
     }
   }
 ```
