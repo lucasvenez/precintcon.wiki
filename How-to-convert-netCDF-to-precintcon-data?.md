@@ -1,7 +1,7 @@
 ```R
 library(ncdf4)
 
-nc <- nc_open("../../Downloads/sa24.daily.2.5.1940-2012.nc")
+nc <- nc_open("dataset.nc")
 
 i = 0
 
